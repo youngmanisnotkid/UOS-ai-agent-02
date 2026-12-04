@@ -1,3 +1,8 @@
 # Working folders the skills create while building
 .taste-skill/
 shots/
+# Personal resume work: this repository is public, keep it out of git
+PRODUCT.md
+DESIGN.md
+resume/
+.impeccable/
